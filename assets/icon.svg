@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="Style Clone pen and pages icon">
+<rect width="256" height="256" rx="52" fill="#DEEAD8"/>
+<path d="M44 71 Q84 58 124 80 L124 202 Q86 180 44 192 Z M132 80 Q172 58 212 71 L212 192 Q172 180 132 202 Z" fill="#FAFAF4" stroke="#23452D" stroke-width="7" stroke-linejoin="round"/>
+<path d="M66 96 Q91 92 111 106 M66 118 Q91 114 111 128 M145 175 Q169 160 191 165" fill="none" stroke="#47AD4D" stroke-width="5" stroke-linecap="round"/>
+<path d="M195 31 L220 56 L152 153 L118 165 L130 131 Z" fill="#47AD4D" stroke="#23452D" stroke-width="6" stroke-linejoin="round"/>
+<path d="M118 165 L162 121" stroke="#23452D" stroke-width="5" stroke-linecap="round"/><circle cx="162" cy="121" r="6" fill="#23452D"/>
+</svg>

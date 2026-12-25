@@ -1,0 +1,14 @@
+# Private writing material — never publish
+profiles/
+samples/
+drafts/
+private/
+outputs/
+.env
+.env.*
+!.env.example
+.DS_Store
+__MACOSX/
+.idea/
+.vscode/
+*.tmp
